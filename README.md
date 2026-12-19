@@ -18,7 +18,7 @@ First-year B.Tech Electronics and Communication Engineering (ECE) student at Del
 
 - **Languages:** C, C++, Python
 - **Hardware & EDA:** Arduino, KiCad
-- **Environment:** Git, VS Code, PyCharm , MinGW/GCC, Jupyter Notebook
+- **Environment:** Git, VS Code, PyCharm, MinGW/GCC, Jupyter Notebook
 
 ## Connect
 
