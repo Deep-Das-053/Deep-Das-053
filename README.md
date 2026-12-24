@@ -1,28 +1,33 @@
 # Hi, I'm Deep Das
 
-First-year B.Tech Electronics and Communication Engineering (ECE) student at Delhi Technological University (DTU). I use GitHub to build practical projects and document my coursework, coding practice, and engineering work as I go.
+First-year **B.Tech Electronics & Communications Engineering (ECE)** student at **Delhi Technological University (DTU)** and Member of the Project Team (Core Electronics) at **Semicon DTU**.
 
-## Featured Projects
+Building foundations step-by-step across **C++17 / DSA**, **core electronics & PCB layout**, and **Python**—keeping projects documented honestly as they progress.
 
-- **[DSA in C++](https://github.com/Deepu-Bhai5/dsa-cpp)** — Structured practice and progress tracking for data structures and algorithms in C++
-- **[Arduino Pushbutton LED](https://github.com/Deepu-Bhai5/arduino-pushbutton-led)** — Digital input/output interfacing with an Arduino Uno
-- **[Two-LED Indicator PCB](https://github.com/Deepu-Bhai5/two-led-indicator-pcb)** — KiCad schematic, PCB layout, routing, DRC, and Gerber workflow
-- **[My Saarthi Chatbot](https://github.com/Deepu-Bhai5/my-saarthi-chatbot)** — Chatbot project built in Jupyter Notebook
+---
 
-## Current Focus & Interests
+### Currently Working On
+- **C++17 & DSA:** GeeksforGeeks C++ track (`29 / 112` solved) — wrapping up control flow before moving into core DSA in [`dsa-cpp`](https://github.com/Deepu-Bhai5/dsa-cpp)
+- **Skill Building:** Python, SQL, Excel, and exploring Embedded Systems & VLSI alongside software fundamentals
 
-- **Currently Working On:** DSA in C++, Python scripting and simulation projects, and core ECE foundations (digital electronics, circuit analysis)
-- **Long-Term Interests:** VLSI & Semiconductor Technology, Embedded Systems, and AI/ML
+---
 
-## Tools & Technologies
+### Repositories & Projects
+- **[`dsa-cpp`](https://github.com/Deepu-Bhai5/dsa-cpp)** — C++17 fundamentals, selected edge-case notes, and GeeksforGeeks progress log transitioning into DSA (`Active`)
+- **[`two-led-indicator-pcb`](https://github.com/Deepu-Bhai5/two-led-indicator-pcb)** — KiCad schematic and PCB layout design for a two-LED indicator board *(layout only — not yet fabricated or hardware-tested)*
+- **[`my-saarthi-chatbot`](https://github.com/Deepu-Bhai5/my-saarthi-chatbot)** — Jupyter Notebook project *(add a one-line description of what it does)*
 
-- **Languages:** C, C++, Python
-- **Hardware & EDA:** Arduino, KiCad
-- **Environment:** Git, VS Code, PyCharm, MinGW/GCC, Jupyter Notebook
+---
 
-## Connect
+### Tools & Languages
+![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?style=flat-square&logo=cplusplus)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-Feel free to explore my repositories, open an issue, or suggest improvements.
+---
 
-- **GitHub:** [@Deepu-Bhai5](https://github.com/Deepu-Bhai5)
-- **LinkedIn:** [Deep Das](https://www.linkedin.com/in/deep-das-ad28052008/)
+### Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Deep_Das-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/deep-das-ad28052008)
