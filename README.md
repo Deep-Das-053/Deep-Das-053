@@ -7,7 +7,7 @@ Building foundations step-by-step across **C++17 / DSA**, **core electronics & P
 ---
 
 ### Currently Working On
-- **C++17 & DSA:** GeeksforGeeks C++ track (`29 / 112` solved) — wrapping up control flow before moving into core DSA in [`dsa-cpp`](https://github.com/Deepu-Bhai5/dsa-cpp)
+- **C++17 & DSA:** GeeksforGeeks C++ track (`36 / 112` solved) — Conditional Statements complete, finishing Loops next before moving into core DSA in [`dsa-cpp`](https://github.com/Deepu-Bhai5/dsa-cpp)
 - **Skill Building:** Python, SQL, Excel, and exploring Embedded Systems & VLSI alongside software fundamentals
 
 ---
