@@ -14,8 +14,8 @@ Building foundations step-by-step across **C++17 / DSA**, **core electronics & P
 
 ### Repositories & Projects
 - **[`dsa-cpp`](https://github.com/Deepu-Bhai5/dsa-cpp)** — C++17 fundamentals, selected edge-case notes, and GeeksforGeeks progress log transitioning into DSA (`Active`)
+- **[`ac-dc-converter-pcb`](https://github.com/Deepu-Bhai5/ac-dc-converter-pcb)** — Bridge-rectified AC-to-DC converter PCB designed in **KiCad 10.0.6** while following [Ampnics' Project 01](https://www.youtube.com/watch?v=dsz6Dzvou2o); DRC passed *(layout only — not yet fabricated or bench-tested)*
 - **[`two-led-indicator-pcb`](https://github.com/Deepu-Bhai5/two-led-indicator-pcb)** — KiCad schematic and PCB layout design for a two-LED indicator board *(layout only — not yet fabricated or hardware-tested)*
-- **[`my-saarthi-chatbot`](https://github.com/Deepu-Bhai5/my-saarthi-chatbot)** — Jupyter Notebook project *(add a one-line description of what it does)*
 
 ---
 
